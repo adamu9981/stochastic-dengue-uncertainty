@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below, together with the paper."
+title: "From noisy data to robust decisions: code and data for tracing uncertainty from dengue surveillance to risk-averse vector control"
+version: 1.0.0
+date-released: 2026-12-19
+license: MIT
+type: software
+authors:
+  - family-names: "Yusha'u"
+    given-names: "Adamu"
+    affiliation: "King Mongkut's University of Technology Thonburi (KMUTT), Bangkok, Thailand"
+    orcid: "https://orcid.org/0009-0007-0061-0932"
+  - family-names: "Humphries"
+    given-names: "Usa Wannasingha"
+    affiliation: "King Mongkut's University of Technology Thonburi (KMUTT), Bangkok, Thailand"
+  - family-names: "Wangwongchai"
+    given-names: "Angkool"
+    affiliation: "King Mongkut's University of Technology Thonburi (KMUTT), Bangkok, Thailand"
+keywords:
+  - dengue
+  - environmental stochasticity
+  - iterated filtering
+  - particle filter
+  - uncertainty quantification
+  - vector control
+  - conditional value-at-risk
+  - Thailand
