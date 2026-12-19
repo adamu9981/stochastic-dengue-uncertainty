@@ -19,11 +19,13 @@ Adamu Yusha'u, Usa Wannasingha Humphries and Angkool Wangwongchai
 |---|---|
 | `*.m`, `*.R` | The programs (see the table of steps below) |
 | `thailand_monthly_dengue_2010_2025.csv` | The data |
-| `results/` | The output files and figures exactly as used in the paper, for reference and comparison |
+| `*.csv` (all other), `Fig_*.pdf` | The output files and figures exactly as used in the paper |
 
-The programs read and write files in the folder they are run from. They do not
-read from `results/`. Running the steps below regenerates every file in
-`results/` in the main folder.
+The programs read and write files in the folder they are run from. The output
+files in this repository are the versions used in the paper. Running the steps
+below regenerates them in place, with the same contents, because every random
+number generator is seeded. The original versions remain in the history of this
+repository and in its Zenodo archive.
 
 ---
 
@@ -119,6 +121,9 @@ source of the paper.
     `final_estimates_v2.csv` to `final_estimates.csv` before step 6.
 - **Step 6** also writes `Fig_profiles.pdf`, the profiles before the
   re-evaluation of step 5. The paper uses `Fig_profiles_v2.pdf` from step 5.
+  The profile intervals and the number of near-optimal fits that step 6 prints
+  use the earlier rule, applied to `final_estimates.csv`. The intervals reported
+  in the paper are those of step 5 (`table3_v2.csv`).
 - **Steps 8–10.** The rolling-origin forecasts use origins at the end of
   2018–2024; the origin at the end of 2024 gives the January–March 2025 check.
   The exploratory ensemble of Section 5.4 is computed in `score_forecasts.R`.
