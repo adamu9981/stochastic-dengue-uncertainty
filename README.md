@@ -1,4 +1,5 @@
-# From noisy data to robust decisions: tracing uncertainty from dengue surveillance to risk-averse vector control
+# From noisy data to robust decisions: likelihood-based estimation and
+risk-averse optimal control of a stochastic dengue model
 
 Code and data that reproduce every table, figure and number in the paper by
 Adamu Yusha'u, Usa Wannasingha Humphries and Angkool Wangwongchai
